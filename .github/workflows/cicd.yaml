@@ -1,0 +1,11 @@
+name: FIRST GITHUB Action Test
+on: push
+
+jobs:
+  b17_first_job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: message
+        run: echo "Welcome to GITHUB Actions by B17D Champs"
+        
